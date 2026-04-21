@@ -1,0 +1,19 @@
+Flask==3.0.3
+pymongo==4.7.2
+python-dotenv==1.0.1
+
+# Data processing
+pandas==2.2.2
+
+# Validation (lightweight, no heavy frameworks)
+pydantic==2.7.1
+
+# Async / background (optional but production-relevant)
+celery==5.4.0
+redis==5.0.4
+
+# Utilities
+tenacity==8.2.3
+flasgger==0.9.7.1
+flask-cors==4.0.1
+pytest==8.3.2
